@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="Changed-file context menu">
+  <defs>
+    <linearGradient id="cfcm-menu-fill" x1="15.8" y1="16.8" x2="31" y2="30.4" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B9BF0"/>
+      <stop offset="1" stop-color="#2866D9"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 4.5h10.5L27 11v12.5a2.8 2.8 0 0 1-2.8 2.8H10a2.8 2.8 0 0 1-2.8-2.8V7.3A2.8 2.8 0 0 1 10 4.5Z" fill="#EAF4FF" stroke="#2E6FA8" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M20.5 4.5v6.7H27" fill="none" stroke="#2E6FA8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M11.2 14.2h7.2M11.2 18.2h4.6" fill="none" stroke="#78A9D1" stroke-width="1.9" stroke-linecap="round"/>
+  <rect x="15.8" y="16.8" width="15.2" height="13.6" rx="4" fill="url(#cfcm-menu-fill)" stroke="#F7FBFF" stroke-width="0.9"/>
+  <circle cx="20.4" cy="23.6" r="1.15" fill="#FFFFFF"/>
+  <circle cx="23.4" cy="23.6" r="1.15" fill="#FFFFFF"/>
+  <circle cx="26.4" cy="23.6" r="1.15" fill="#FFFFFF"/>
+</svg>

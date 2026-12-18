@@ -1,0 +1,53 @@
+{
+  "name": "dsh-changed-file-context-menu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Adds a right-click file menu, including Copy file path, to the changed-files capsule in DeepSeek Harness conversations.",
+  "license": "MIT",
+  "homepage": "https://github.com/novv1/dsh-changed-file-context-menu#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/novv1/dsh-changed-file-context-menu.git"
+  },
+  "bugs": {
+    "url": "https://github.com/novv1/dsh-changed-file-context-menu/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "context-menu",
+    "copy-path"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-context-menu"]
+    }
+  }
+}

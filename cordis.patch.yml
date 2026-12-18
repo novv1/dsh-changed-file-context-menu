@@ -1,0 +1,4 @@
+# 为对话中的文件变更胶囊补齐文件右键菜单（Host 行为为空，浏览器侧负责手势）。
+- insert:
+    - id: changed-file-context-menu
+      name: dsh-changed-file-context-menu

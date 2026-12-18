@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Changed-file context menu",
+    "description": "Adds a right-click file menu to the changed-files capsule in conversations, including Copy file path. Single-file cards and each row of a multi-file changed-files list accept the pointer gesture, Shift+F10, and the Menu key; the other entries reuse DSH's existing file actions. No configuration is needed."
+  }
+}
